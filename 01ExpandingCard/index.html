@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        font-family: system-ui, Arial;
+      }
+
+      header {
+        padding: 1rem;
+        text-align: center;
+      }
+      .header-heading {
+        text-align: center;
+      }
+      main {
+        display: flex;
+        justify-content: center;
+        min-height: calc(100vh - 100px);
+      }
+      .img-containner {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        width: 80%;
+      }
+      .imgTag {
+        height: auto;
+        max-width: 10%;
+        min-height: 100%;
+        display: block;
+        object-fit: cover;
+        border-radius: 20px;
+        transition: 0.5s ease-in-out;
+      }
+      .imgTag.expanded {
+      max-width: 50%;
+      transition: 0.5s ease-in-out;
+      z-index: 10;
+    }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1 class="header-heading">Expanding Card</h1>
+    </header>
+    <main>
+      <div class="img-containner">
+        <img
+          class="img-01 imgTag expanded"
+          id="img-01"
+          src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=1024x1024&w=0&k=20&c=z8_rWaI8x4zApNEEG9DnWlGXyDIXe-OmsAyQ5fGPVV8="
+          alt=""
+        />
+        <img
+          class="img-02 imgTag"
+          id="img-02"
+          src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=1024x1024&w=0&k=20&c=z8_rWaI8x4zApNEEG9DnWlGXyDIXe-OmsAyQ5fGPVV8="
+          alt=""
+        />
+        <img
+          class="img-03 imgTag"
+          id="img-03"
+          src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=1024x1024&w=0&k=20&c=z8_rWaI8x4zApNEEG9DnWlGXyDIXe-OmsAyQ5fGPVV8="
+          alt=""
+        />
+        <img
+          class="img-04 imgTag"
+          id="img-04"
+          src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=1024x1024&w=0&k=20&c=z8_rWaI8x4zApNEEG9DnWlGXyDIXe-OmsAyQ5fGPVV8="
+          alt=""
+        />
+        <img
+          class="img-05 imgTag"
+          id="img-05"
+          src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=1024x1024&w=0&k=20&c=z8_rWaI8x4zApNEEG9DnWlGXyDIXe-OmsAyQ5fGPVV8="
+          alt=""
+        />
+      </div>
+    </main>
+    <script src="./index.js"></script>
+  </body>
+</html>
